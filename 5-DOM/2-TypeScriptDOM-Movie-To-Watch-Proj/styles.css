@@ -42,7 +42,9 @@ body{
     padding: 10px 0;
     border-bottom: 1px solid #ddd;
 }
-
+#movie-list ul li .name {
+  flex-grow: 1; /* pushes the buttons to the right */
+}
 #movie-list ul li:hover{
    border-left: #9361bf 2px solid;
    background: #f4f4f4;
@@ -50,6 +52,15 @@ body{
 
 .delete{
     background-color: #df5b3f;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.Update{
+    background-color: #00ff15;
     color: #fff;
     border: none;
     padding: 5px 10px;
